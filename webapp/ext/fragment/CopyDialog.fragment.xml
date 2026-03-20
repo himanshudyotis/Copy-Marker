@@ -1,0 +1,45 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:core="sap.ui.core">
+
+    <Dialog
+        id="copyDetailsDialog"
+        title="Copy Details"
+        titleAlignment="Center">
+
+        <content>
+            <l:VerticalLayout
+                id="copyDetailsLayout"
+                class="sapUiSmallMarginBeginEnd sapUiSmallMarginTopBottom">
+
+                <CheckBox
+                    id="FabricWidth"
+                    text="Fabric Width"/>
+
+                <CheckBox
+                    id="MarkerDetails"
+                    text="Marker Details"/>
+
+                <CheckBox
+                    id="FabricAverage"
+                    text="Fabric Average"/>
+
+            </l:VerticalLayout>
+        </content>
+
+        <buttons>
+            <Button
+                id="btnCopyConfirm"
+                text="Copy Details"
+                type="Emphasized"
+                press=".onCopyConfirm"/>
+            <Button
+                id="btnCopyCancel"
+                text="Cancel"
+                press=".onCopyCancel"/>
+        </buttons>
+
+    </Dialog>
+
+</core:FragmentDefinition>
